@@ -1,3 +1,5 @@
+#Setting up Grial theme
+
 ##iOS
 You need to copy "Appearance.cs" file from Grial sample to your iOS folder on your project.
 This file is the responsible for the styling iOS apps.
