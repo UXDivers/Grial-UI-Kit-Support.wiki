@@ -1,6 +1,6 @@
-#Setting up Grial theme
+##Setting up Grial theme
 
-##iOS
+###iOS
 You need to copy "Appearance.cs" file from Grial sample to your iOS folder on your project.
 This file is the responsible for the styling iOS apps.
  
@@ -22,7 +22,7 @@ from the AppDelegate.cs.
 
 
 
-##Android
+###Android
 You will need to copy two files, both named "Styles.xml". 
 
 These are the responsible for setting the styles on Android apps.
