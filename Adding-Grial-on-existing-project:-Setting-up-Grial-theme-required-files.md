@@ -1,12 +1,12 @@
 ##Setting up Grial theme
 
 ###iOS
-You need to copy "Appearance.cs" file from Grial sample to your iOS folder on your project.
+You need to copy **"Appearance.cs"** file from Grial sample to your iOS folder on your project.
 This file is the responsible for the styling iOS apps.
  
-If you take a look at it you will find the different native controls globally styled most of them using the "AccentColor" color (that one you set on "App.xaml").
+If you take a look at it you will find the different native controls globally styled most of them using the **"AccentColor"** color (that one you set on **"App.xaml"**).
 
-So for instance if  you need to change the navigation bar color to use a different color than the "AccentColor" you simply change the value on this file.
+So for instance if  you need to change the navigation bar color to use a different color than the **"AccentColor"** you simply change the value on this file.
 
 ![image](https://cloud.githubusercontent.com/assets/15996999/11451822/eb2bf4ca-95b1-11e5-8fb5-8cf91a38546e.png) 
 
@@ -20,10 +20,11 @@ from the AppDelegate.cs.
 
 ![image](https://cloud.githubusercontent.com/assets/15996999/11451883/ad75b1f0-95b3-11e5-86b7-9c0f2e4622ac.png)
 
+Now the required files to support the theme are set.
 
 
 ###Android
-You will need to copy two files, both named "Styles.xml". 
+You will need to copy two files, both named **"Styles.xml"**. 
 
 These are the responsible for setting the styles on Android apps.
 
