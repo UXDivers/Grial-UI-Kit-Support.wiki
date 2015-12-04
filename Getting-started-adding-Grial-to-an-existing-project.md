@@ -46,3 +46,5 @@ For instance, this is correct and will work fine:
 ~~~
 <Color x:Key="AccentColor">Red</Color>
 ~~~
+
+For additional information please refer to on "Theme and branding of your app" section on "GettingStarted.md" file provided with your purchased copy of Grial.
