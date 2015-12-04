@@ -19,3 +19,30 @@ Just in case, take a look below, once you extract the content form the .xam file
 ![image](https://cloud.githubusercontent.com/assets/15996999/11590268/c48c07b8-9a6d-11e5-8ac4-b13c22a65832.png)
 
 ![image](https://cloud.githubusercontent.com/assets/15996999/11590276/ce4af0ca-9a6d-11e5-843f-e1af4e38a4c0.png)
+
+### Can't see my new color applied on Grial theme
+**Question:**I changed AccentColor on the resource dictionary on App.xaml, but when I compile I cannot see any change
+
+**Answer:** You need to make sure the files "Colors.tt" are placed correctly on your project structure both on Android and iOS.
+
+Everytime you change any of the exported colors you **MUST** compile (On Xamarin Studio, Right click on "Colors.tt" > Tools > Process T4 Templates) to see your changes on your app.
+
+Another thing you need to keep in mind is that **colors need to be in hexadecimal format with the alpha included**.
+
+For instance, this is correct and will work fine:
+
+~~~
+<Color x:Key="AccentColor">#FFDA125F</Color>
+~~~
+
+...but this will not work:
+
+~~~
+<Color x:Key="AccentColor">#DA125F</Color>
+~~~
+
+...neither this one:
+
+~~~
+<Color x:Key="AccentColor">Red</Color>
+~~~
