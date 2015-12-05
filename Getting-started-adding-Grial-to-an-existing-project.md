@@ -6,6 +6,17 @@ In some other cases, people need to add Grial to an existing project, which coul
 Here we will have a list of tips, workarounds, and FAQs related.
 
 ## FAQs
+
+### Xamarin Forms 2.0 related
+**Question:** While I try to run your sample I get the exception "The propertyName of Label.XAlignProperty is not XAlign"
+
+**Answer:** You are using Xamarin Forms 2.0 which is not currently supported out of the box by Grial 1.1.0.
+Please refer to the following page in order to fix the issue:
+https://developer.xamarin.com/releases/xamarin-forms/xamarin-forms-2.0/2.0.0/
+
+***
+
+
 ### Referencing artina dlls
 **Question:** I'm presumably missing a reference in the iOS project. I've looked, but I can't spot what's missing.
 
@@ -19,6 +30,10 @@ Just in case, take a look below, once you extract the content form the .xam file
 ![image](https://cloud.githubusercontent.com/assets/15996999/11590268/c48c07b8-9a6d-11e5-8ac4-b13c22a65832.png)
 
 ![image](https://cloud.githubusercontent.com/assets/15996999/11590276/ce4af0ca-9a6d-11e5-843f-e1af4e38a4c0.png)
+
+
+***
+
 
 ### Can't see my new color applied on Grial theme
 **Question:**I changed AccentColor on the resource dictionary on App.xaml, but when I compile I cannot see any change
