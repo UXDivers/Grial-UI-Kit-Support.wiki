@@ -3,7 +3,7 @@
 ## Getting started
 
 
-### Adding Grial to new project
+### Adding Grial to a new project
 
 * Getting started on a new project based on Grial sample
 
