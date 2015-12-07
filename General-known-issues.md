@@ -10,3 +10,13 @@
 **Solution:** The current workaround is just to remove extra lines manually after compilation.
 
 ---
+
+**Issue:**
+> The Xamarin.Forms version in a File->New Solution in Xamarin Studio is not the same as in the Grial Sample. If updating the new solution, Xamarin.Forms 2.0 is downloaded, which isn't supported yet.
+
+**Solution:** Run the follwing command in the Package Console in Visual Studio, when you have your newly created solution open:
+> Update-Package Xamarin.Forms -version 1.5.0.6447
+
+Sadly this is only possible in Visual Studio (on Windows), as the Package Console cannot be used in Xamarin Studio.
+
+---
