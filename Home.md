@@ -5,14 +5,14 @@
 
 ### Adding Grial to new project
 
-(needs content)
+* Getting started on a new project based on Grial sample
 
 
-### Adding Grial to an existing
+### Adding Grial to an existing project
 
-[Adding Grial to an existing project](https://github.com/UXDivers/Grial-UI-Kit-Bugs-1.1.0/wiki/Getting-started-adding-Grial-to-an-existing-project)
+* [Adding Grial to an existing project](https://github.com/UXDivers/Grial-UI-Kit-Bugs-1.1.0/wiki/Getting-started-adding-Grial-to-an-existing-project)
 
-[Setting up Grial theme required files](https://github.com/UXDivers/Grial-UI-Kit-Bugs-1.1.0/wiki/Adding-Grial-on-existing-project:-Setting-up-Grial-theme-required-files)
+* [Setting up Grial theme required files](https://github.com/UXDivers/Grial-UI-Kit-Bugs-1.1.0/wiki/Adding-Grial-on-existing-project:-Setting-up-Grial-theme-required-files)
 
 ## Known issues
-[General known issues](https://github.com/UXDivers/Grial-UI-Kit-Bugs-1.1.0/wiki/General-known-issues)
+* [General known issues](https://github.com/UXDivers/Grial-UI-Kit-Bugs-1.1.0/wiki/General-known-issues)
