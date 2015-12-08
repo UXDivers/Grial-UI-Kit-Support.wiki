@@ -1,5 +1,8 @@
 # General known issues
  
+## iOS app crashes 
+https://github.com/UXDivers/Grial-UI-Kit-Bugs-1.1.0/wiki/App-will-crashes-on-startup-with-an-exception-about-not-finding-the-UXDivers.Artina.Shared.iOS.dll
+
 ## Visual Studio 2015 Community
 
 ### Grial theme compilation generates blank lines 
