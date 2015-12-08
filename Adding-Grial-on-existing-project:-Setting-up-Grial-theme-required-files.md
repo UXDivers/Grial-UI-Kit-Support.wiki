@@ -22,6 +22,11 @@ from the AppDelegate.cs.
 
 Now the required files to support the theme are set.
 
+#### AssemblyInfo.cs
+If you take over all the content of the App.xaml from the sample project, you app will crash on startup with an exception about not finding the UXDivers.Artina.Shared.iOS.dll.
+Even though you have added a reference to the file in your iOS project, the linker cannot see it as you are not using directly from code, but only via the XAML files.
+Therefore you need to add the AssemblyInfo.cs file from the sample project, which will make the linker include the UXDivers.Artina.Shared.iOS.dll in your iOS build.
+
 
 ###Android
 You will need to copy two files, both named **"Styles.xml"**. 
