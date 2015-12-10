@@ -19,3 +19,6 @@
 * [Making Grial 1.1.0 compatible with Xamarin Forms 2.0](https://github.com/UXDivers/Grial-UI-Kit-Bugs-1.1.0/wiki/Making-Grial-1.1.0-compatible-with-Xamarin-Forms-2.0)
 * [App will crashes on startup with an exception about not finding the UXDivers.Artina.Shared.iOS.dll](https://github.com/UXDivers/Grial-UI-Kit-Bugs-1.1.0/wiki/App-will-crashes-on-startup-with-an-exception-about-not-finding-the-UXDivers.Artina.Shared.iOS.dll)
 * [The "About" page isn't working on iOS9](https://github.com/UXDivers/Grial-UI-Kit-Bugs-1.1.0/wiki/The-%22About%22-page-isn't-working-on-iOS9)
+
+## Links
+* Grial UI Kit review (http://blogs.plainconcepts.com/xamarinteam/2015/12/01/grial-uikit-review/)
