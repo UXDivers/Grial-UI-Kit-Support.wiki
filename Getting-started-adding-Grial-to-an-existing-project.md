@@ -12,6 +12,7 @@ Here we will have a list of tips, workarounds, and FAQs related.
 
 **Answer:** You are using Xamarin Forms 2.0 which is not currently supported out of the box by Grial 1.1.0.
 Please refer to the following page in order to fix the issue:
+
 https://github.com/UXDivers/Grial-UI-Kit-Bugs-1.1.0/wiki/Making-Grial-1.1.0-compatible-with-Xamarin-Forms-2.0
 
 ***
