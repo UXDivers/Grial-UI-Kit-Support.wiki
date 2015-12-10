@@ -21,4 +21,4 @@
 * [The "About" page isn't working on iOS9](https://github.com/UXDivers/Grial-UI-Kit-Bugs-1.1.0/wiki/The-%22About%22-page-isn't-working-on-iOS9)
 
 ## Links
-* Grial UI Kit review (http://blogs.plainconcepts.com/xamarinteam/2015/12/01/grial-uikit-review/)
+* [Grial UI Kit review](http://blogs.plainconcepts.com/xamarinteam/2015/12/01/grial-uikit-review/)
