@@ -22,3 +22,4 @@
 
 ## Links
 * [Grial UI Kit review](http://blogs.plainconcepts.com/xamarinteam/2015/12/01/grial-uikit-review/)
+* [Optimizing **XF2.0 apps** for maximum performance](https://blog.xamarin.com/optimizing-xamarin-forms-apps-for-maximum-performance/)
