@@ -16,3 +16,4 @@
 
 ## Known issues
 * [General known issues](https://github.com/UXDivers/Grial-UI-Kit-Bugs-1.1.0/wiki/General-known-issues)
+* [Making Grial 1.1.0 compatible with Xamarin Forms 2.0](https://github.com/UXDivers/Grial-UI-Kit-Bugs-1.1.0/wiki/Making-Grial-1.1.0-compatible-with-Xamarin-Forms-2.0)
