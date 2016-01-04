@@ -17,4 +17,4 @@ I found the specific reason:
 
 ![image](https://cloud.githubusercontent.com/assets/15996999/12086588/580f6eae-b2aa-11e5-9a2f-f7c0aeab302a.png)
 
-While I was adding comments I accidentally commented something within a comment...sadly there where no visual clues on editor to let me know that and the compilation message was absolutely confusing!
+While I was adding comments I accidentally commented something within a comment...sadly there were no visual clues on editor to let me know that and the compilation message was absolutely confusing!
