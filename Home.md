@@ -2,6 +2,8 @@
 
 ## Getting started
 
+### Running Grial downloaded sample
+* [The sample solution doesn't build](wiki/The-sample-solution-doesn't-build)
 
 ### Adding Grial to a new project
 
