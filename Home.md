@@ -8,6 +8,7 @@
 ### Adding Grial to a new project
 
 * Getting started on a new project based on Grial sample
+ * How to create a new app using the ui and themes provided in the kit
 
 
 ### Adding Grial to an existing project
