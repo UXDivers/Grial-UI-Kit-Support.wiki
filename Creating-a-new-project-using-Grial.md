@@ -36,7 +36,18 @@ You will need to copy Appearance.cs file from the Grial.iOS project to your iOS 
 
 For more detailed info please refer to the [Setting up Grial theme required files for iOS](https://github.com/UXDivers/Grial-UI-Kit-Support-And-Issues/wiki/Adding-Grial-on-existing-project:-Setting-up-Grial-theme-required-files#ios).
 
-## Custom Renderers
+### Custom Renderers
 
 Grial makes use of several custom renderers declared on each platform through its own AssemblyInfo.cs file.
 So in order to get them available for your project you will need to add them to your AssemblyInfo.cs files on each project (PCL, Android, iOS).
+
+**NOTE:** Depending on your needs, you could need to customize the Grial theme for your app. Also you could not need some of the custom renderers so in such case you can simply not declare them on your project.
+
+### Styles on App.xaml file
+
+App.xaml file centralizes all the theme resources used (colors, units, images, styles) on Grial sample.
+So what we recommend is just to copy them to your App.xaml file on your new project.
+Probably you will not use all of them but you can do that optimization part -remove not used resources- later. The easiest way to make everything work at first will be just to copy everything.
+
+## Adding pages to your project
+
