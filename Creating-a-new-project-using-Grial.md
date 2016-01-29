@@ -69,6 +69,6 @@ It will be also neccessary to change `x:Class` as the code behind.
 
 On your project's code behind typically you will need to replace the sample data view models  with your app's ones.
 
-Finally, if you are using [Gorilla Player](//gorillaplayer.com) remember to copy the `SampleData.json` file from the Grial sample to your project to allow previewing it. 
+Finally, if you are using [Gorilla Player](www.gorillaplayer.com) remember to copy the `SampleData.json` file from the Grial sample to your project to allow previewing it. 
 
 You will probably need to update your `SampleData.json` file to correctly feed your views with data according to your pages/templates names and data structures.
