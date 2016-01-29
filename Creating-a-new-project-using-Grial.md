@@ -46,8 +46,12 @@ So in order to get them available for your project you will need to add them to 
 ### Styles on App.xaml file
 
 App.xaml file centralizes all the theme resources used (colors, values, images, styles, etc.) on Grial sample.
+
 So what we recommend is just to copy them to your App.xaml file on your new project.
-Probably you will not use all of them but you can do that optimization part -remove not used resources, move resources to specific pages that uses them- later. The easiest way to make everything work at first will be just to copy everything.
+
+Probably you will not use all of them but you can do that optimization part -remove not used resources, move resources to specific pages that uses them- later. 
+
+The easiest way to make everything work at first will be just to copy everything.
 
 ## Adding pages and templates to your project
 
