@@ -45,9 +45,84 @@ So in order to get them available for your project you will need to add them to 
 
 ### Styles on App.xaml file
 
-App.xaml file centralizes all the theme resources used (colors, units, images, styles) on Grial sample.
+App.xaml file centralizes all the theme resources used (colors, values, images, styles, etc.) on Grial sample.
 So what we recommend is just to copy them to your App.xaml file on your new project.
-Probably you will not use all of them but you can do that optimization part -remove not used resources- later. The easiest way to make everything work at first will be just to copy everything.
+Probably you will not use all of them but you can do that optimization part -remove not used resources, move resources to specific pages that uses them- later. The easiest way to make everything work at first will be just to copy everything.
 
-## Adding pages to your project
+## Adding pages and templates to your project
 
+Now that you have the needed infrastructure for Grial theme it is time for you to use the pages and templates.
+
+Basically you will need to copy and paste pages -ContentPages- and its templates -ContentViews- from Grial Sample to your project.
+
+Pages reference templates using xml namespaces defined on the header of the document. This is typically something like the following:
+
+~~~
+xmlns:views="clr-namespace:UXDivers.Artina.Grial;assembly=UXDivers.Artina.Grial"
+~~~
+
+Since your pages will be on another assembly, you will need to change at least the assembly name by the one from the PCL assembly where these pages will be.
+
+If you need to change the namespace on the templates -ContentViews- you will need to change also the "clr-namespace".
+It will be also neccessary to change x:Class as the code behind.
+
+Grial provides 30+ templates which target common patterns in apps UIs. Each one of them is fully functional page sample, with its code behind and data bindings to help bootstrapping your app or prototype.
+
+Basically the templates fit two categories, the Common ones:
+
+~~~
+   Grial
+    |_ Views
+        |_ Common
+~~~
+...and the specific ones:
+
+~~~
+   Grial
+    |_ Views
+        |_ Articles
+        |_ Dashboards
+        |_ Ecommerce
+        |_ Logins
+        |_ Messages
+        |_ Navigation
+        |_ Settings
+        |_ Social
+        |_ Theme
+        |_ Walkthrough
+~~~
+
+Inside each category folder you will find sample pages and in most cases item templates (used as items in repeaters controls such as ListViews). Take a look at the Dashboards folder as an example:
+~~~
+   Grial
+    |_ Views
+        |_ Dashboards
+            |_ Templates
+            |   |_ DashboardItemTemplate.xaml
+            |
+            |_ DashboardWithImages.xaml
+            |_ Dashboard.xaml
+            |_ DashboardFlat.xaml
+~~~
+
+The "DashWidgetView.xaml" contains the common template that will be used in all of the dashboards pages.
+
+The common views
+
+Common views are ContentViews that are used often more than once in an app.
+
+~~~
+   Grial
+    |_ Views
+        |_ Common               
+            |_ Badge.xaml
+            |_ BrandBlock.xaml
+            |_ CircleIcon.xaml
+            |_ CustomNavBar.xaml
+~~~
+
+To visualize them simply run the sample app and go to:
+
+~~~
+Grial Theme > Grial Common Views
+~~~
