@@ -10,13 +10,13 @@ Typically Grial makes use of:
 
 ## Basic project setup
 
-* In your PCL
- * add references to UXdivers.Artina.Grial.dll
+* In your PCL add references to:
+ * UXdivers.Artina.Grial.dll
 
-* In your Android project 
- * add references to UXdivers.Artina.Grial.dll
- * add references to UXdivers.Artina.Grial.Droid.dll
+* In your Android project add references to: 
+ * UXdivers.Artina.Grial.dll
+ * UXdivers.Artina.Grial.Droid.dll
 
-* In your iOS project 
- * add references to UXdivers.Artina.Grial.dll
- * add references to UXdivers.Artina.Grial.iOS.dll
+* In your iOS project add references to:
+ * UXdivers.Artina.Grial.dll
+ * UXdivers.Artina.Grial.iOS.dll
