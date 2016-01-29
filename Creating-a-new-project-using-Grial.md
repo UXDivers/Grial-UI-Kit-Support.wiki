@@ -20,3 +20,9 @@ Typically Grial makes use of:
 * In your iOS project add references to:
  * UXdivers.Artina.Grial.dll
  * UXdivers.Artina.Grial.iOS.dll
+
+## Theming
+
+### Android
+
+You will need to copy the following
