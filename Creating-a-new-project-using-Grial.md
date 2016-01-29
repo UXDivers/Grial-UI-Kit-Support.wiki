@@ -63,66 +63,10 @@ xmlns:views="clr-namespace:UXDivers.Artina.Grial;assembly=UXDivers.Artina.Grial"
 
 Since your pages will be on another assembly, you will need to change at least the assembly name by the one from the PCL assembly where these pages will be.
 
-If you need to change the namespace on the templates -ContentViews- you will need to change also the "clr-namespace".
-It will be also neccessary to change x:Class as the code behind.
+If you need to change the namespace on the templates -ContentViews- you will need to change also the `"clr-namespace"`.
 
-Grial provides 30+ templates which target common patterns in apps UIs. Each one of them is fully functional page sample, with its code behind and data bindings to help bootstrapping your app or prototype.
+It will be also neccessary to change `x:Class` as the code behind.
 
-Basically the templates fit two categories, the Common ones:
+On your project's code behind typically you will need to replace the sample data view models  with your app's ones.
 
-~~~
-   Grial
-    |_ Views
-        |_ Common
-~~~
-...and the specific ones:
-
-~~~
-   Grial
-    |_ Views
-        |_ Articles
-        |_ Dashboards
-        |_ Ecommerce
-        |_ Logins
-        |_ Messages
-        |_ Navigation
-        |_ Settings
-        |_ Social
-        |_ Theme
-        |_ Walkthrough
-~~~
-
-Inside each category folder you will find sample pages and in most cases item templates (used as items in repeaters controls such as ListViews). Take a look at the Dashboards folder as an example:
-~~~
-   Grial
-    |_ Views
-        |_ Dashboards
-            |_ Templates
-            |   |_ DashboardItemTemplate.xaml
-            |
-            |_ DashboardWithImages.xaml
-            |_ Dashboard.xaml
-            |_ DashboardFlat.xaml
-~~~
-
-The "DashWidgetView.xaml" contains the common template that will be used in all of the dashboards pages.
-
-The common views
-
-Common views are ContentViews that are used often more than once in an app.
-
-~~~
-   Grial
-    |_ Views
-        |_ Common               
-            |_ Badge.xaml
-            |_ BrandBlock.xaml
-            |_ CircleIcon.xaml
-            |_ CustomNavBar.xaml
-~~~
-
-To visualize them simply run the sample app and go to:
-
-~~~
-Grial Theme > Grial Common Views
-~~~
+Finally, if you are using Gorilla Player remember to copy the `SampleData.json` file from the Grial sample to your project to allow previewing it. You will probably need to update your `SampleData.json` file to correctly feed your views with data according to your pages/templates names and data structures.
