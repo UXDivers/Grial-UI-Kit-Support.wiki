@@ -7,7 +7,7 @@
 
 ### Adding Grial to a new project
 
-* Getting started on a new project based on Grial sample
+* [Getting started on a new project based on Grial sample](https://github.com/UXDivers/Grial-UI-Kit-Support-And-Issues/wiki/Creating-a-new-project-using-Grial)
  * How to create a new app using the ui and themes provided in the kit
 
 
