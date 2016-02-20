@@ -9,13 +9,15 @@
 
 * [Getting started on a new project based on Grial sample](https://github.com/UXDivers/Grial-UI-Kit-Support-And-Issues/wiki/Creating-a-new-project-using-Grial)
  * How to create a new app using the ui and themes provided in the kit
-
+ * [How to add icons to your project](https://github.com/UXDivers/Grial-UI-Kit-Support-And-Issues/wiki/How-to-add-icons-to-your-project)
 
 ### Adding Grial to an existing project
 
 * [Adding Grial to an existing project](https://github.com/UXDivers/Grial-UI-Kit-Bugs-1.1.0/wiki/Getting-started-adding-Grial-to-an-existing-project)
 
 * [Setting up Grial theme required files](https://github.com/UXDivers/Grial-UI-Kit-Bugs-1.1.0/wiki/Adding-Grial-on-existing-project:-Setting-up-Grial-theme-required-files)
+
+* [How to add icons to your project](https://github.com/UXDivers/Grial-UI-Kit-Support-And-Issues/wiki/How-to-add-icons-to-your-project)
 
 ## Known issues
 * [General known issues](https://github.com/UXDivers/Grial-UI-Kit-Bugs-1.1.0/wiki/General-known-issues)
