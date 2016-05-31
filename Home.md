@@ -1,4 +1,4 @@
-# Welcome to the Grial-UI-Kit-Support-And-Issues wiki!
+# Welcome to the Grial UI Kit Support wiki!
 
 ## Getting started
 
