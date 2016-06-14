@@ -44,6 +44,10 @@ These are the responsible for setting the styles on Android apps.
 
 ![image](https://cloud.githubusercontent.com/assets/15996999/16044791/36ddf1b4-321c-11e6-9d0c-da8dc436fb11.png)
 
+Also, you will need to copy the files on the **layout** folder:
+
+![image](https://cloud.githubusercontent.com/assets/15996999/16045918/ee896ba0-3220-11e6-8574-3b125d2695ec.png)
+
 Finally, you will need to set the theme as one of the attributes of `MainActivity.cs`:
 
 ~~~
@@ -64,3 +68,5 @@ Make sure you are using AppCompatV7 on you project:
 `public class MainActivity : FormsAppCompatActivity`
 
 ![image](https://cloud.githubusercontent.com/assets/15996999/11451894/f912dbb0-95b3-11e5-9758-829aff93bae6.png)
+
+Just take a look at the MainActivity.cs provided with Grial sample app.
