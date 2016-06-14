@@ -37,14 +37,30 @@ UXDivers.Artina.Shared.iOS.dll
 
 
 ###Android
-You will need to copy two files, both named **"Styles.xml"**. 
+
+You will need to copy two files, both named **"Style.xml"**. 
 
 These are the responsible for setting the styles on Android apps.
 
-![image](https://cloud.githubusercontent.com/assets/15996999/11451831/32005ff8-95b2-11e5-82ec-b33486c6302e.png)
+![image](https://cloud.githubusercontent.com/assets/15996999/16044791/36ddf1b4-321c-11e6-9d0c-da8dc436fb11.png)
 
-Finally, you will need to set the theme as one of the attributes of MainActivity.cs:
+Finally, you will need to set the theme as one of the attributes of `MainActivity.cs`:
 
-    [Activity ( Theme = "@style/AppTheme" )]
+~~~
+    [Activity (
+		Label = "Artina Grial",
+		Theme = "@style/AppTheme",
+		Icon="@android:color/transparent",
+		MainLauncher = false)
+	]
+~~~
+
+Make sure you are using AppCompatV7 on you project:
+
+![image](https://cloud.githubusercontent.com/assets/15996999/16045033/23be0aa0-321d-11e6-8f48-4060c209507c.png)
+
+...and you will need to extend `MainActivity` from `FormsAppCompatActivity`:
+
+`public class MainActivity : FormsAppCompatActivity`
 
 ![image](https://cloud.githubusercontent.com/assets/15996999/11451894/f912dbb0-95b3-11e5-9758-829aff93bae6.png)
