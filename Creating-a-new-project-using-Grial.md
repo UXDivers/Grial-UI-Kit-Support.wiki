@@ -4,22 +4,22 @@ Typically Grial makes use of:
 
 * Styles from App.xaml
 * Pages, views and templates
-* Controls from UXdivers.Artina.Shared.dll
-* Custom renderers from UXdivers.Artina.Shared.dll
+* Controls from UXDivers.Artina.Shared.dll
+* Custom renderers from UXDivers.Artina.Shared.dll
 * Specific styles for each platform
 
 ## Basic project setup
 
 * In your PCL add references to:
- * UXdivers.Artina.Grial.dll
+ * UXDivers.Artina.Shared.dll
 
 * In your Android project add references to: 
- * UXdivers.Artina.Grial.dll
- * UXdivers.Artina.Grial.Droid.dll
+ * UXDivers.Artina.Shared.dll
+ * UXDivers.Artina.Shared.Droid.dll
 
 * In your iOS project add references to:
- * UXdivers.Artina.Grial.dll
- * UXdivers.Artina.Grial.iOS.dll
+ * UXDivers.Artina.Shared.dll
+ * UXDivers.Artina.Shared.iOS.dll
 
 ## Theming
 
