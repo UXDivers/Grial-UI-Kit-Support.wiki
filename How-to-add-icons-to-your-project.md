@@ -11,18 +11,13 @@ Then add this to your **info.plist** file:
 	</array>
 ```
 
-**NOTE:** It seems there is another option for **info.plist**, the **'Fonts provided by application'** entry.
+**NOTE:** The display name for the **UAppFonts** in the **info.plist** editor is **'Fonts provided by application'**.
 
 
 
 ## For Android:
 
-Create a class 
-~~~
-/Renderers/CustomFontLabelRenderer.cs 
-~~~
-take the content from Grial's sample project.
-
+Copy the **CustomFontLabelRenderer.cs** from Grial's sample project (located **Grial.Droid/Renderers/**). 
 
 Add the 
 ~~~
@@ -36,7 +31,7 @@ to the
 
 Select the file, and make sure the Build Action is set to **"AndroidAsset"** in the Properties tab. Should be like that by default.
 
-Add the **CustomFontLabelRenderer** to your **AssemblyInfo**:
+Register the **CustomFontLabelRenderer** custom renderer to your **AssemblyInfo**:
 
 `[assembly: ExportRenderer(typeof(Label), typeof(YourCustomNamepaceHere.Renderers.CustomFontLabelRenderer))]`
 
