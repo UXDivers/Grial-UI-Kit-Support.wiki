@@ -11,7 +11,7 @@ Then add this to your **info.plist** file:
 	</array>
 ```
 
-**NOTE:** The display name for the **UAppFonts** in the **info.plist** editor is **'Fonts provided by application'**.
+**NOTE:** The display name for the **UIAppFonts** in the **info.plist** editor is **'Fonts provided by application'**.
 
 
 
