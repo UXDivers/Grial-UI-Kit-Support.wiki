@@ -1,4 +1,8 @@
 # General known issues
+
+## Grial on Xamarin.Forms 2.3.3.168 issues
+* [Cannot compile T4 templates](https://github.com/UXDivers/Grial-UI-Kit-Support/wiki/Can't-compile-T4-templates)
+* ['System.DateTime' Error](https://github.com/UXDivers/Grial-UI-Kit-Support/wiki/'System.DateTime'-Error)
  
 ## iOS app crashes 
 https://github.com/UXDivers/Grial-UI-Kit-Bugs-1.1.0/wiki/App-will-crashes-on-startup-with-an-exception-about-not-finding-the-UXDivers.Artina.Shared.iOS.dll
