@@ -1,6 +1,6 @@
 # Welcome to the Grial UI Kit Support wiki!
 
-## Grial on Xamarin.Forms 2.3.3.168 issues ![](https://cloud.githubusercontent.com/assets/15996999/18928497/c32535ce-8596-11e6-97c7-2138f59aa18b.png)
+## Grial on Xamarin.Forms 2.3.3+ issues ![](https://cloud.githubusercontent.com/assets/15996999/18928497/c32535ce-8596-11e6-97c7-2138f59aa18b.png)
 * [Cannot compile T4 templates](https://github.com/UXDivers/Grial-UI-Kit-Support/wiki/Can't-compile-T4-templates)
 * ['System.DateTime' Error](https://github.com/UXDivers/Grial-UI-Kit-Support/wiki/'System.DateTime'-Error)
  
