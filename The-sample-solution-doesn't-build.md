@@ -9,3 +9,9 @@ You will need at least "samples" and "lib" folders in order to have Grial sample
 
 
 ![image](https://cloud.githubusercontent.com/assets/15996999/11590259/b8c7750c-9a6d-11e5-9e62-6847adef0edc.png)
+
+**Answer:** 16.01.17: I have to say, for getting a lot of bucks, your tutorials suck! 
+Downloaded the zip, tried to open it.. 27 errors in Xamarin. 
+No link on the webpage to an official wiki (this here looks like a joke for a real business) - 
+No tutorials available how to setup the project correctly. 
+Come on guys, you are receiving quite some money here - Where is the effort? 
