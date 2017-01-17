@@ -32,6 +32,7 @@
 * [The "About" page isn't working on iOS9](https://github.com/UXDivers/Grial-UI-Kit-Bugs-1.1.0/wiki/The-%22About%22-page-isn't-working-on-iOS9)
 
 ## General Help
+* [AppCompat: No resource found that matches the given name 'Theme.AppCompat.Light.*'](ALGO)
 * [XAMLC: No property, bindable property, or event found for 'Children](https://github.com/UXDivers/Grial-UI-Kit-Support-And-Issues/wiki/XAMLC:-No-property,-bindable-property,-or-event-found-for-'Children')
 
 ## Links
