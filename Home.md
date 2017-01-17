@@ -1,6 +1,7 @@
 # Welcome to the Grial UI Kit Support wiki!
 
 ## Grial on Xamarin.Forms 2.3.3+ issues ![](https://cloud.githubusercontent.com/assets/15996999/18928497/c32535ce-8596-11e6-97c7-2138f59aa18b.png)
+* [AppCompat: No resource found that matches the given name 'Theme.AppCompat.Light.*'](https://github.com/UXDivers/Grial-UI-Kit-Support/wiki/AppCompat:-No-resource-found-that-matches-the-given-name-'Theme.AppCompat.Light.*')
 * [Cannot compile T4 templates](https://github.com/UXDivers/Grial-UI-Kit-Support/wiki/Can't-compile-T4-templates)
 * ['System.DateTime' Error](https://github.com/UXDivers/Grial-UI-Kit-Support/wiki/'System.DateTime'-Error)
 * ['Grial may slow down your iPhone' Error](https://github.com/UXDivers/Grial-UI-Kit-Support/issues/118)
@@ -32,7 +33,6 @@
 * [The "About" page isn't working on iOS9](https://github.com/UXDivers/Grial-UI-Kit-Bugs-1.1.0/wiki/The-%22About%22-page-isn't-working-on-iOS9)
 
 ## General Help
-* [AppCompat: No resource found that matches the given name 'Theme.AppCompat.Light.*'](ALGO)
 * [XAMLC: No property, bindable property, or event found for 'Children](https://github.com/UXDivers/Grial-UI-Kit-Support-And-Issues/wiki/XAMLC:-No-property,-bindable-property,-or-event-found-for-'Children')
 
 ## Links
