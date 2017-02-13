@@ -2,7 +2,7 @@
 
 ###iOS
 You need to copy **"Appearance.cs"** file from Grial sample to your iOS folder on your project.
-This file is the responsible for the styling iOS apps.
+This file is the responsible for the styling iOS apps. Update the namespace in the copied file according to your application, e.g. 'namespace MyApp.iOS'.
  
 If you take a look at it you will find the different native controls globally styled most of them using the **"AccentColor"** color (that one you set on **"App.xaml"**).
 
@@ -23,7 +23,7 @@ from the AppDelegate.cs.
 Now the required files to support the theme are set.
 
 #### AssemblyInfo.cs
-If you take over all the content of the App.xaml from the sample project, you app will crash on startup with an exception about not finding the 
+If you take over all the content of the App.xaml from the sample project, your app will crash on startup with an exception about not finding the 
 ~~~
 UXDivers.Artina.Shared.iOS.dll.
 ~~~
@@ -41,6 +41,8 @@ UXDivers.Artina.Shared.iOS.dll
 You will need to copy two files, both named **"Style.xml"**. 
 
 These are the responsible for setting the styles on Android apps.
+
+From the values-directory, also copy the content of file **"Colors.xml"** into a new file **"Colors.xml"** in your values-directory.
 
 ![image](https://cloud.githubusercontent.com/assets/15996999/16044791/36ddf1b4-321c-11e6-9d0c-da8dc436fb11.png)
 
@@ -70,3 +72,5 @@ Make sure you are using AppCompatV7 on you project:
 ![image](https://cloud.githubusercontent.com/assets/15996999/11451894/f912dbb0-95b3-11e5-9758-829aff93bae6.png)
 
 Just take a look at the MainActivity.cs provided with Grial sample app.
+
+Last but not least also copy file **"SplashActivity.cs"** into your Droid Project and update the namespace accordingly, e.g. 'namespace myApp.Droid'. Make also sure you have put a **"splash.png"** at least in your drawable directory (higher resolution images copied into the other drawable-directories is optional).
