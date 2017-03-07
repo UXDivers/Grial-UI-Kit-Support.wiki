@@ -109,7 +109,7 @@ When you download the .zip fill containing both solutions (full and starter) the
 This file (called ***"GrialLicense"***) must have a BuildAction as EmbeddedResource, and must also be present in both platform projects (iOS and Android).
 
 #### How it works?
-The license verifies that the app name and package are the same on the license file (this is what was configured through Grial Adminand when the solution was downloaded).
+The license verifies that the app name and package are the same on the license file (this is what was configured through Grial Admin and when the solution was downloaded).
 
 In both platforms initializations (AppDelegate.cs and MainActivity.cs) the license will be invoked using the namespace configured on Grial Admin webiste as a parameter.
 
@@ -136,7 +136,7 @@ Basically there are two modes:
     - Allows to renew the license as many times as could be needed.
 
 - Production
-    - ***Once in this mode there is no way to change it back**.
+    - ***Once in this mode there is no way to change it back***.
     - You use it once you are sure your project namespaces, etc., won't change.
 
 
@@ -753,7 +753,7 @@ When you download the .zip fill containing both solutions (full and starter) the
 This file (called ***"GrialLicense"***) must have a BuildAction as EmbeddedResource, and must also be present in both platform projects (iOS and Android).
 
 #### How it works?
-The license verifies that the app name and package are the same on the license file (this is what was configured through Grial Adminand when the solution was downloaded).
+The license verifies that the app name and package are the same on the license file (this is what was configured through Grial Admin and when the solution was downloaded).
 
 In both platforms initializations (AppDelegate.cs and MainActivity.cs) the license will be invoked using the namespace configured on Grial Admin webiste as a parameter.
 
@@ -780,7 +780,7 @@ Basically there are two modes:
     - Allows to renew the license as many times as could be needed.
 
 - Production
-    - ***Once in this mode there is no way to change it back**.
+    - ***Once in this mode there is no way to change it back***.
     - You use it once you are sure your project namespaces, etc., won't change.
 ### <a name="adding-font-icons-to-your-project"></a> Adding Font Icons To Your Project
 
