@@ -1517,7 +1517,7 @@ One of the remarkable features of this category is the use of `<WebView>`
 
 ---
 
-###Walkthroughs### 
+###Walkthroughs
 
 The Walkthroughs views and their item templates are used to explain users the main features of your app. Think of it as a "tutorial mode" where the UI demonstrate features to the user.
 
