@@ -1,6 +1,6 @@
 ## Grial 2.0 Overview
+![image](https://cloud.githubusercontent.com/assets/15996999/24151211/d43ffe52-0e26-11e7-9b3c-d84f4fd496d1.png)
 
-![Grial](http://54.94.174.188:3000/system/uploads/images/grial_2_hero.png)
 
 Grial offers a set of beautiful XAML UI views made for Xamarin Forms. These cover the most typical Mobile UI patterns and crafted with developers in mind. 
 
